@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Charles Marais | Integration Engineer · Solutions Architect · Technical PM</title>
+  <meta name="description" content="Charles Marais is an engineer from Cape Town who connects ERPs, automates workflows and leads delivery. Open to Technical Project Manager, Solutions Architect and Integration Engineer roles in South Africa and the UAE." />
+  <meta property="og:title" content="Charles Marais | I connect systems and get things done" />
+  <meta property="og:description" content="Integration Engineer, Solutions Architect and Technical PM. Cape Town, open to Dubai." />
+  <meta property="og:image" content="assets/img/headshot-suit.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" id="top">
+    <a href="#top" class="logo">charles<span>.</span>marais</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#beyond">Beyond work</a>
+      <a href="#contact" class="btn btn-small">Let's talk</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Integration Engineer · Solutions Architect · Technical PM</p>
+        <h1>I connect systems, lead the work and <span class="grad">get it done.</span></h1>
+        <p class="lead">Hi, I'm Charles, an electrical engineer from Cape Town with an entrepreneur's drive. I link ERPs to the platforms people actually work in, automate the boring stuff away, and turn messy requirements into tools that teams love using.</p>
+        <div class="hero-cta">
+          <a href="#work" class="btn">See my work</a>
+          <a href="assets/docs/Charles-Marais-CV.pdf" class="btn btn-ghost" download>Download CV</a>
+        </div>
+        <p class="status"><span class="dot"></span> Open to roles in South Africa and Dubai, UAE</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/headshot-suit.jpg" alt="Charles Marais smiling, wearing a suit" width="600" height="750" />
+      </div>
+    </section>
+
+    <!-- NUMBERS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="stat"><strong data-count="30" data-suffix="+">30+</strong><span>clients with live ERP integrations</span></div>
+      <div class="stat"><strong data-count="70" data-suffix="%+">70%+</strong><span>less manual work in client onboarding</span></div>
+      <div class="stat"><strong data-count="200" data-suffix="+">200+</strong><span>assets monitored with IoT and digital twins</span></div>
+      <div class="stat"><strong data-count="4" data-suffix="+ yrs">4+ yrs</strong><span>building integrations and BI at Pragma</span></div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <p class="eyebrow">Selected work</p>
+      <h2>Things I've built that people use every day</h2>
+      <p class="section-intro">What matters most to me is that it works and it helps someone. Here are a few projects that did both.</p>
+
+      <article class="feature reveal">
+        <div class="feature-text">
+          <div class="card-tag">Featured · AI product · Team project</div>
+          <h3>Canvas Coach: helping first-time founders get investor-ready</h3>
+          <p>Most business ideas in South Africa never get funded, and it's rarely because of the idea. Founders don't know what investors want to see, and investors struggle to find prepared founders. With my team, I built Canvas Coach to close that gap from both sides.</p>
+          <ul class="ticks">
+            <li>A guided 9-step Lean Canvas with live AI suggestions and an AI coach that reviews each block</li>
+            <li>Budget tool with break-even and runway, plus a 100-point readiness score</li>
+            <li>A Founder Hub covering company registration, quotes and invoices, funding comparisons and weekly goals</li>
+            <li>An opt-in Investor Hub where founders share a standardised profile with approved investors</li>
+          </ul>
+          <p class="small">Built with React 19, TypeScript, Vite and Express, hosted on Render with CI/CD on every push. Server-side OpenAI integration with prompt-injection guards, rate limiting and hashed access keys.</p>
+          <ul class="chips"><li>React</li><li>TypeScript</li><li>OpenAI API</li><li>CI/CD</li><li>AI safety</li></ul>
+          <div class="feature-links">
+            <a class="btn btn-small" href="https://lnkd.in/d8_yYUwJ" target="_blank" rel="noopener">Code &amp; guide</a>
+            <a class="btn btn-small btn-ghost" href="https://www.linkedin.com/in/charles-marais-33a269185/recent-activity/all/" target="_blank" rel="noopener">Read the LinkedIn post</a>
+          </div>
+        </div>
+        <div class="feature-visual canvas-visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-bar"><span></span><span></span><span></span></div>
+            <div class="mock-grid">
+              <div>Problem</div><div>Solution</div><div class="hl">Unique value</div><div>Advantage</div><div>Customers</div>
+              <div>Metrics</div><div>Channels</div><div>Costs</div><div>Revenue</div>
+            </div>
+            <div class="mock-score"><span>Readiness</span><b>82<small>/100</small></b></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature feature-flip reveal">
+        <div class="feature-text">
+          <div class="card-tag">Final-year project · Hardware</div>
+          <h3>Design of a fluxgate magnetometer</h3>
+          <p>For my B.Eng at Stellenbosch, I designed, simulated, built and tested a sensor that measures extremely weak magnetic fields. I characterised a sensor with largely unknown parameters, modelled it in LTspice, designed the PCB and brought analogue and digital systems together in a working prototype.</p>
+          <p class="small">The driver circuit saturates the core with a Class AB Darlington stage, and an ADA2200 does synchronous demodulation as a lock-in amplifier. A microcontroller then reads a high-resolution ADC over SPI. Supervised by Prof C.J. Fourie.</p>
+          <ul class="chips"><li>Analogue electronics</li><li>LTspice</li><li>PCB design</li><li>Embedded / SPI</li><li>Signal processing</li></ul>
+          <div class="feature-links">
+            <a class="btn btn-small" href="assets/docs/fluxgate-magnetometer-poster.pdf" target="_blank" rel="noopener">View the poster (PDF)</a>
+          </div>
+        </div>
+        <a class="feature-visual" href="assets/docs/fluxgate-magnetometer-poster.pdf" target="_blank" rel="noopener">
+          <img src="assets/img/fluxgate-poster.jpg" alt="Project poster: Design of a fluxgate magnetometer" loading="lazy" />
+        </a>
+      </article>
+
+      <h3 class="sub-head">At Pragma and Machina Systems</h3>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-tag">Integration</div>
+          <h3>ERP to Pragma On Key, in real time</h3>
+          <p>I connect SAP, Syspro, Business Central and Tracker to Pragma On Key over REST APIs, so work orders, assets and costs stay in sync without anyone re-typing data.</p>
+          <p class="result">Live for <b>30+ clients</b></p>
+          <ul class="chips"><li>Dell Boomi</li><li>REST APIs</li><li>SAP</li><li>Syspro</li><li>Business Central</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-tag">Automation</div>
+          <h3>Client onboarding on autopilot</h3>
+          <p>Onboarding a new client used to be a long checklist of manual steps. I automated it end to end, from setup to notifications.</p>
+          <p class="result"><b>70%+</b> less manual effort</p>
+          <ul class="chips"><li>Power Automate</li><li>Python</li><li>MS Teams</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-tag">Data &amp; alerts</div>
+          <h3>Load-shedding early warning</h3>
+          <p>I pulled Eskom's load-shedding schedules into our internal dashboards, so teams could see outages coming and plan around them.</p>
+          <p class="result">Prevented <b>20+ downtime incidents</b></p>
+          <ul class="chips"><li>Eskom API</li><li>PostgreSQL</li><li>Dashboards</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-tag">Bot</div>
+          <h3>The Telegram bot that sets itself up</h3>
+          <p>A Python bot that creates a channel for each client and routes the right notifications to it automatically.</p>
+          <p class="result">Saves <b>4 hours a week</b> per client</p>
+          <ul class="chips"><li>Python</li><li>Telegram Bot API</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-tag">Business intelligence</div>
+          <h3>Monthly reporting, from 6 hours to 1</h3>
+          <p>Internal BI tools and KPI dashboards that operations, finance and IT actually trust, built from requirements sessions with each team.</p>
+          <p class="result"><b>6h → 1h</b> every month</p>
+          <ul class="chips"><li>Wyn Reports</li><li>PostgreSQL</li><li>VBA</li><li>Power BI</li></ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-tag">IoT</div>
+          <h3>Digital twins and IoT monitoring</h3>
+          <p>Worked with cross-functional teams to deploy digital-twin models and live device monitoring, and built OSIsoft PI dashboards for real-time process data.</p>
+          <p class="result"><b>200+ assets</b> monitored</p>
+          <ul class="chips"><li>OSIsoft PI</li><li>IoT</li><li>Azure</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="about-photo reveal">
+        <img src="assets/img/headshot-pragma.jpg" alt="Charles Marais in a Pragma shirt" loading="lazy" width="500" height="625" />
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">About me</p>
+        <h2>An engineer with an entrepreneur's engine</h2>
+        <p>I studied Electrical &amp; Electronic Engineering at Stellenbosch, but I've never been the type to stay in one box. I'm happiest in the space between the tech and the people using it: running the workshop, sketching the solution, building it, and seeing a team's day get easier.</p>
+        <p>I bring a lot of energy and I'm always positive. I like to move fast, try things and keep going until it works. Leading people comes naturally, from coaching rugby at university to running my own events business today.</p>
+        <p>Right now I'm completing an <b>M.Eng in Engineering Management</b> at Stellenbosch (2027). My thesis looks at <b>governing agentic AI in military and defence settings</b>: the framework, the risks and whether organisations are ready for it.</p>
+        <div class="skills">
+          <div><h4>Integration &amp; automation</h4><p>Dell Boomi, REST APIs, Power Automate, ERP integration, Telegram Bot API</p></div>
+          <div><h4>Code</h4><p>Python (advanced), SQL, Java, VBA, Go</p></div>
+          <div><h4>Cloud &amp; data</h4><p>Azure, PostgreSQL, Power BI, Wyn Reports, OSIsoft PI</p></div>
+          <div><h4>AI</h4><p>LLM API integration, prompt engineering, AI-assisted development with Claude, ChatGPT and Copilot</p></div>
+          <div><h4>Delivery</h4><p>Requirements workshops, solution design, Agile/Scrum, client presentations, team leadership</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <p class="eyebrow">Experience</p>
+      <h2>Where I've been</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="when">Oct 2024 – now</span>
+          <h3>Business Intelligence Developer <em>· Pragma</em></h3>
+          <p>ERP integrations for 30+ clients, workflow automation in Dell Boomi, Power Automate and Python, KPI dashboards, and presenting integration designs to clients in business terms.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">Feb 2024 – now</span>
+          <h3>Founder &amp; Owner <em>· Professional Sound Services</em></h3>
+          <p>Started and run a live-sound and equipment-rental business. I lead a team of DJs and handle bookings, client planning and on-site sound, plus the automation behind invoicing and marketing.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">Aug 2022 – Sep 2024</span>
+          <h3>Business Intelligence Engineer <em>· Pragma</em></h3>
+          <p>Internal BI tools, the Eskom load-shedding alerts, the Telegram bot and digital-twin and IoT rollouts for 200+ assets.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">Jan – Jul 2022</span>
+          <h3>System Integration Specialist <em>· Machina Systems</em></h3>
+          <p>OSIsoft PI dashboards for real-time process monitoring. Trained 12 engineers and built reusable display templates.</p>
+        </li>
+        <li class="reveal">
+          <span class="when">2019 – 2021</span>
+          <h3>Internships <em>· NewSpace Systems &amp; Entersekt</em></h3>
+          <p>Aerospace hardware in Altium Designer, and a Go microservice on Kubernetes in a fintech Scrum team.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <p class="eyebrow">Education &amp; leadership</p>
+      <h2>Made in Stellenbosch</h2>
+      <div class="edu">
+        <article class="edu-card reveal">
+          <div class="edu-photo" style="background-image:url('assets/img/su-engineering.jpg')"></div>
+          <div class="edu-body">
+            <img class="edu-logo" src="assets/logos/stellenbosch-university.png" alt="Stellenbosch University logo" loading="lazy" />
+            <div>
+              <h4>Stellenbosch University</h4>
+              <p><b>M.Eng Engineering Management</b> · 2025 – 2027 (part-time)<br />Thesis: governing agentic AI in military and defence contexts</p>
+              <p><b>B.Eng Electrical &amp; Electronic Engineering (Informatics)</b> · 2018 – 2021<br />Final-year project: design of a fluxgate magnetometer</p>
+            </div>
+          </div>
+        </article>
+        <article class="edu-card reveal">
+          <div class="edu-photo" style="background-image:url('assets/img/dagbreek-aerial.jpg')"></div>
+          <div class="edu-body">
+            <img class="edu-logo" src="assets/logos/dagbreek.png" alt="Dagbreek residence crest" loading="lazy" />
+            <div>
+              <h4>Dagbreek Residence</h4>
+              <p><b>House Committee Member</b> · 2020 – 2021<br />Led policy, sport and social programmes for 300+ students</p>
+              <p><b>Rugby Coach</b> (2020) and <b>Team Manager</b> (2019)</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- VENTURES -->
+    <section id="ventures" class="section">
+      <p class="eyebrow">Ventures</p>
+      <h2>Things I'm building on the side</h2>
+      <p class="section-intro">I'm an entrepreneur at heart. Alongside my day job, I'm building these.</p>
+      <div class="ventures">
+        <article class="venture reveal">
+          <div class="venture-logo" style="background-image:url('assets/img/dj-setup.jpg')"></div>
+          <div class="venture-body">
+            <span class="badge live">Running since 2024</span>
+            <h3>Professional Sound Services</h3>
+            <p>Live sound, DJs and equipment rental for weddings, corporate events and concerts in Cape Town. I lead a team of DJs and built the website and the automation behind bookings, invoicing and marketing.</p>
+            <a class="venture-link" href="https://www.professionalsoundservices.co.za" target="_blank" rel="noopener">professionalsoundservices.co.za →</a>
+          </div>
+        </article>
+        <article class="venture reveal">
+          <div class="venture-logo" style="background-image:url('assets/img/pointzero.jpg'); background-position: center 8%"></div>
+          <div class="venture-body">
+            <span class="badge soon">Launching July 2027</span>
+            <h3>Point Zero</h3>
+            <p>An AI-native golf platform for South African golfers and clubs, with live group scoring, AI scorecard scanning and voice entry, an AI coach, easy booking and sharing. I'm the founder and built the working prototype end to end.</p>
+            <a class="venture-link" href="https://point-zero.onrender.com/" target="_blank" rel="noopener">Try the prototype →</a>
+          </div>
+        </article>
+        <article class="venture reveal">
+          <!-- Replace with <img src="assets/logos/markor.png" alt="Markor Holdings logo"> when ready -->
+          <div class="venture-logo placeholder"><span>MH</span></div>
+          <div class="venture-body">
+            <span class="badge soon">Coming soon</span>
+            <h3>Markor Holdings</h3>
+            <p>More to share soon.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BEYOND -->
+    <section id="beyond" class="section beyond">
+      <p class="eyebrow">Beyond the day job</p>
+      <h2>Always building, always on the move</h2>
+      <div class="gallery">
+        <figure class="g-tall reveal">
+          <img src="assets/img/dagbreek.jpg" alt="Dagbreek residence courtyard in Stellenbosch" loading="lazy" />
+          <figcaption>Dagbreek, Stellenbosch · where it started</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/aad-2026.jpg" alt="Charles at the Africa Aerospace and Defence 2026 expo" loading="lazy" />
+          <figcaption>Africa Aerospace &amp; Defence 2026 · thesis research</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/africa-tech-festival.jpg" alt="Charles at Africa Tech Festival" loading="lazy" />
+          <figcaption>Africa Tech Festival</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/lisbon.jpg" alt="Charles in Lisbon" loading="lazy" />
+          <figcaption>Lisbon</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/snowboarding.jpg" alt="Charles snowboarding" loading="lazy" />
+          <figcaption>On the slopes</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="assets/img/malaga.jpg" alt="Charles above Málaga" loading="lazy" />
+          <figcaption>Málaga</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Let's build something that works.</h2>
+      <p>I'm looking for my next challenge as a <b>Technical Project Manager</b>, <b>Solutions Architect</b> or <b>Integration Engineer</b>, in South Africa or Dubai. If that sounds like your team, I'd love to chat.</p>
+      <div class="contact-links">
+        <a class="btn" href="mailto:charlesmarais.za@gmail.com">charlesmarais.za@gmail.com</a>
+        <a class="btn btn-ghost" href="tel:+27837946687">+27 83 794 6687</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/charles-marais-33a269185/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> Charles Marais · Cape Town, South Africa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
